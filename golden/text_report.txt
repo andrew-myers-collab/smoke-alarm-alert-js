@@ -1,0 +1,10 @@
+golden/clean_t3.wav: ALERT T3 at 12.70 s
+  group T3 start=4.99 s
+  group T3 start=8.99 s
+  group T3 start=12.99 s
+  group T3 start=16.99 s
+  group T3 start=20.99 s
+  group T3 start=24.99 s
+  segments: 39, tone frames: 602
+golden/beeps_no_alert.wav: no alert
+  segments: 7, tone frames: 48

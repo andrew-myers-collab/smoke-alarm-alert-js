@@ -1,0 +1,511 @@
+{
+  "files": [
+    {
+      "file": "golden/clean_t3.wav",
+      "alert": true,
+      "kind": "T3",
+      "alert_time_s": 12.704,
+      "groups": [
+        {
+          "kind": "T3",
+          "start_s": 4.992
+        },
+        {
+          "kind": "T3",
+          "start_s": 8.992
+        },
+        {
+          "kind": "T3",
+          "start_s": 12.992
+        },
+        {
+          "kind": "T3",
+          "start_s": 16.992
+        },
+        {
+          "kind": "T3",
+          "start_s": 20.992
+        },
+        {
+          "kind": "T3",
+          "start_s": 24.992
+        }
+      ],
+      "segments": [
+        {
+          "on": false,
+          "start_s": 0.0,
+          "dur_s": 4.992
+        },
+        {
+          "on": true,
+          "start_s": 4.992,
+          "dur_s": 0.512
+        },
+        {
+          "on": false,
+          "start_s": 5.504,
+          "dur_s": 0.496
+        },
+        {
+          "on": true,
+          "start_s": 6.0,
+          "dur_s": 0.496
+        },
+        {
+          "on": false,
+          "start_s": 6.496,
+          "dur_s": 0.496
+        },
+        {
+          "on": true,
+          "start_s": 6.992,
+          "dur_s": 0.512
+        },
+        {
+          "on": false,
+          "start_s": 7.504,
+          "dur_s": 1.488
+        },
+        {
+          "on": true,
+          "start_s": 8.992,
+          "dur_s": 0.512
+        },
+        {
+          "on": false,
+          "start_s": 9.504,
+          "dur_s": 0.496
+        },
+        {
+          "on": true,
+          "start_s": 10.0,
+          "dur_s": 0.496
+        },
+        {
+          "on": false,
+          "start_s": 10.496,
+          "dur_s": 0.496
+        },
+        {
+          "on": true,
+          "start_s": 10.992,
+          "dur_s": 0.512
+        },
+        {
+          "on": false,
+          "start_s": 11.504,
+          "dur_s": 1.488
+        },
+        {
+          "on": true,
+          "start_s": 12.992,
+          "dur_s": 0.512
+        },
+        {
+          "on": false,
+          "start_s": 13.504,
+          "dur_s": 0.496
+        },
+        {
+          "on": true,
+          "start_s": 14.0,
+          "dur_s": 0.496
+        },
+        {
+          "on": false,
+          "start_s": 14.496,
+          "dur_s": 0.496
+        },
+        {
+          "on": true,
+          "start_s": 14.992,
+          "dur_s": 0.512
+        },
+        {
+          "on": false,
+          "start_s": 15.504,
+          "dur_s": 1.488
+        },
+        {
+          "on": true,
+          "start_s": 16.992,
+          "dur_s": 0.512
+        },
+        {
+          "on": false,
+          "start_s": 17.504,
+          "dur_s": 0.496
+        },
+        {
+          "on": true,
+          "start_s": 18.0,
+          "dur_s": 0.496
+        },
+        {
+          "on": false,
+          "start_s": 18.496,
+          "dur_s": 0.496
+        },
+        {
+          "on": true,
+          "start_s": 18.992,
+          "dur_s": 0.512
+        },
+        {
+          "on": false,
+          "start_s": 19.504,
+          "dur_s": 1.488
+        },
+        {
+          "on": true,
+          "start_s": 20.992,
+          "dur_s": 0.512
+        },
+        {
+          "on": false,
+          "start_s": 21.504,
+          "dur_s": 0.496
+        },
+        {
+          "on": true,
+          "start_s": 22.0,
+          "dur_s": 0.496
+        },
+        {
+          "on": false,
+          "start_s": 22.496,
+          "dur_s": 0.496
+        },
+        {
+          "on": true,
+          "start_s": 22.992,
+          "dur_s": 0.512
+        },
+        {
+          "on": false,
+          "start_s": 23.504,
+          "dur_s": 1.488
+        },
+        {
+          "on": true,
+          "start_s": 24.992,
+          "dur_s": 0.512
+        },
+        {
+          "on": false,
+          "start_s": 25.504,
+          "dur_s": 0.496
+        },
+        {
+          "on": true,
+          "start_s": 26.0,
+          "dur_s": 0.496
+        },
+        {
+          "on": false,
+          "start_s": 26.496,
+          "dur_s": 0.496
+        },
+        {
+          "on": true,
+          "start_s": 26.992,
+          "dur_s": 0.512
+        },
+        {
+          "on": false,
+          "start_s": 27.504,
+          "dur_s": 1.488
+        },
+        {
+          "on": true,
+          "start_s": 28.992,
+          "dur_s": 0.512
+        },
+        {
+          "on": false,
+          "start_s": 29.504,
+          "dur_s": 0.496
+        }
+      ],
+      "tone_frames": 602
+    },
+    {
+      "file": "golden/beeps_no_alert.wav",
+      "alert": false,
+      "kind": null,
+      "alert_time_s": null,
+      "groups": [],
+      "segments": [
+        {
+          "on": false,
+          "start_s": 0.0,
+          "dur_s": 4.992
+        },
+        {
+          "on": true,
+          "start_s": 4.992,
+          "dur_s": 0.256
+        },
+        {
+          "on": false,
+          "start_s": 5.248,
+          "dur_s": 0.256
+        },
+        {
+          "on": true,
+          "start_s": 5.504,
+          "dur_s": 0.256
+        },
+        {
+          "on": false,
+          "start_s": 5.76,
+          "dur_s": 0.24
+        },
+        {
+          "on": true,
+          "start_s": 6.0,
+          "dur_s": 0.256
+        },
+        {
+          "on": false,
+          "start_s": 6.256,
+          "dur_s": 23.744
+        }
+      ],
+      "tone_frames": 48
+    },
+    {
+      "file": "golden/co_t4.wav",
+      "alert": true,
+      "kind": "T4",
+      "alert_time_s": 15.504,
+      "groups": [
+        {
+          "kind": "T4",
+          "start_s": 4.992
+        },
+        {
+          "kind": "T4",
+          "start_s": 10.8
+        },
+        {
+          "kind": "T4",
+          "start_s": 16.592
+        },
+        {
+          "kind": "T4",
+          "start_s": 22.4
+        }
+      ],
+      "segments": [
+        {
+          "on": false,
+          "start_s": 0.0,
+          "dur_s": 4.992
+        },
+        {
+          "on": true,
+          "start_s": 4.992,
+          "dur_s": 0.112
+        },
+        {
+          "on": false,
+          "start_s": 5.104,
+          "dur_s": 0.096
+        },
+        {
+          "on": true,
+          "start_s": 5.2,
+          "dur_s": 0.096
+        },
+        {
+          "on": false,
+          "start_s": 5.296,
+          "dur_s": 0.096
+        },
+        {
+          "on": true,
+          "start_s": 5.392,
+          "dur_s": 0.112
+        },
+        {
+          "on": false,
+          "start_s": 5.504,
+          "dur_s": 0.096
+        },
+        {
+          "on": true,
+          "start_s": 5.6,
+          "dur_s": 0.096
+        },
+        {
+          "on": false,
+          "start_s": 5.696,
+          "dur_s": 5.104
+        },
+        {
+          "on": true,
+          "start_s": 10.8,
+          "dur_s": 0.096
+        },
+        {
+          "on": false,
+          "start_s": 10.896,
+          "dur_s": 0.096
+        },
+        {
+          "on": true,
+          "start_s": 10.992,
+          "dur_s": 0.112
+        },
+        {
+          "on": false,
+          "start_s": 11.104,
+          "dur_s": 0.096
+        },
+        {
+          "on": true,
+          "start_s": 11.2,
+          "dur_s": 0.096
+        },
+        {
+          "on": false,
+          "start_s": 11.296,
+          "dur_s": 0.096
+        },
+        {
+          "on": true,
+          "start_s": 11.392,
+          "dur_s": 0.112
+        },
+        {
+          "on": false,
+          "start_s": 11.504,
+          "dur_s": 5.088
+        },
+        {
+          "on": true,
+          "start_s": 16.592,
+          "dur_s": 0.112
+        },
+        {
+          "on": false,
+          "start_s": 16.704,
+          "dur_s": 0.096
+        },
+        {
+          "on": true,
+          "start_s": 16.8,
+          "dur_s": 0.096
+        },
+        {
+          "on": false,
+          "start_s": 16.896,
+          "dur_s": 0.096
+        },
+        {
+          "on": true,
+          "start_s": 16.992,
+          "dur_s": 0.112
+        },
+        {
+          "on": false,
+          "start_s": 17.104,
+          "dur_s": 0.096
+        },
+        {
+          "on": true,
+          "start_s": 17.2,
+          "dur_s": 0.096
+        },
+        {
+          "on": false,
+          "start_s": 17.296,
+          "dur_s": 5.104
+        },
+        {
+          "on": true,
+          "start_s": 22.4,
+          "dur_s": 0.096
+        },
+        {
+          "on": false,
+          "start_s": 22.496,
+          "dur_s": 0.096
+        },
+        {
+          "on": true,
+          "start_s": 22.592,
+          "dur_s": 0.112
+        },
+        {
+          "on": false,
+          "start_s": 22.704,
+          "dur_s": 0.096
+        },
+        {
+          "on": true,
+          "start_s": 22.8,
+          "dur_s": 0.096
+        },
+        {
+          "on": false,
+          "start_s": 22.896,
+          "dur_s": 0.096
+        },
+        {
+          "on": true,
+          "start_s": 22.992,
+          "dur_s": 0.112
+        },
+        {
+          "on": false,
+          "start_s": 23.104,
+          "dur_s": 5.088
+        },
+        {
+          "on": true,
+          "start_s": 28.192,
+          "dur_s": 0.112
+        },
+        {
+          "on": false,
+          "start_s": 28.304,
+          "dur_s": 0.096
+        },
+        {
+          "on": true,
+          "start_s": 28.4,
+          "dur_s": 0.096
+        },
+        {
+          "on": false,
+          "start_s": 28.496,
+          "dur_s": 0.096
+        },
+        {
+          "on": true,
+          "start_s": 28.592,
+          "dur_s": 0.112
+        },
+        {
+          "on": false,
+          "start_s": 28.704,
+          "dur_s": 0.096
+        },
+        {
+          "on": true,
+          "start_s": 28.8,
+          "dur_s": 0.096
+        },
+        {
+          "on": false,
+          "start_s": 28.896,
+          "dur_s": 1.104
+        }
+      ],
+      "tone_frames": 130
+    }
+  ]
+}

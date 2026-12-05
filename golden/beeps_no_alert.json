@@ -1,0 +1,49 @@
+{
+  "files": [
+    {
+      "file": "golden/beeps_no_alert.wav",
+      "alert": false,
+      "kind": null,
+      "alert_time_s": null,
+      "groups": [],
+      "segments": [
+        {
+          "on": false,
+          "start_s": 0.0,
+          "dur_s": 4.992
+        },
+        {
+          "on": true,
+          "start_s": 4.992,
+          "dur_s": 0.256
+        },
+        {
+          "on": false,
+          "start_s": 5.248,
+          "dur_s": 0.256
+        },
+        {
+          "on": true,
+          "start_s": 5.504,
+          "dur_s": 0.256
+        },
+        {
+          "on": false,
+          "start_s": 5.76,
+          "dur_s": 0.24
+        },
+        {
+          "on": true,
+          "start_s": 6.0,
+          "dur_s": 0.256
+        },
+        {
+          "on": false,
+          "start_s": 6.256,
+          "dur_s": 23.744
+        }
+      ],
+      "tone_frames": 48
+    }
+  ]
+}

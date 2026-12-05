@@ -1,0 +1,14 @@
+t3_3100_clean.wav      ALERT T3 at 12.7 s   expected ALERT T3   OK
+t3_3400_noisy.wav      ALERT T3 at 12.7 s   expected ALERT T3   OK
+t3_520_square.wav      ALERT T3 at 12.7 s   expected ALERT T3   OK
+t3_jitter.wav          ALERT T3 at 12.3 s   expected ALERT T3   OK
+t3_far.wav             ALERT T3 at 12.7 s   expected ALERT T3   OK
+t3_dropout.wav         ALERT T3 at 20.7 s   expected ALERT T3   OK
+t4_co.wav              ALERT T4 at 15.5 s   expected ALERT T4   OK
+continuous_tone.wav    no alert             expected no alert   OK
+appliance_beeps.wav    no alert             expected no alert   OK
+t3_single_group.wav    no alert             expected no alert   OK
+music_like.wav         no alert             expected no alert   OK
+speech_like.wav        no alert             expected no alert   OK
+latency on t3_3100_clean.wav: 7.712 s (goal <= 10 s)
+12 file(s): 12 OK, 0 mismatch
