@@ -2,6 +2,8 @@
 
 # smoke-alarm-alert-js
 
+[![ci](https://github.com/andrew-myers-collab/smoke-alarm-alert-js/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/smoke-alarm-alert-js/actions/workflows/ci.yml)
+
 A person who is deaf, hard of hearing, or a deep sleeper can miss the sound of a smoke alarm. This tool listens for the temporal-three (T3) alarm pattern in a WAV recording. When it finds two T3 groups at the correct spacing, it reports an alert. It also finds the temporal-four (T4) carbon monoxide pattern. It is a supplement to listed smoke alarms only. This project is a JavaScript (Node 22) port of the Python project `smoke-alarm-alert`. It has the same rules, rule IDs, rounding, report fields and exit codes, so you can compare the two implementations. It has no npm dependency.
 
 ## Quick start
